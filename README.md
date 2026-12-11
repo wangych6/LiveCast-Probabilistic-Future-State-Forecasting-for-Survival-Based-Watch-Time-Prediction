@@ -57,9 +57,9 @@ sha256sum -c SHA256SUMS   # macOS: shasum -a 256 -c SHA256SUMS
 
 Start with the [day-7 viewing labels](watch_events/test/day-07-labels.parquet): this is a two-column file (`event_id`, `watch_time_s_capped`) with 22,622 rows. If you see a short text pointer rather than Parquet, fetch the LFS objects before checking hashes. The [manifest](manifest.json) records paths, row counts, sizes and hashes for all 35 shards (1,051,768,175 bytes); [schema.json](schema.json) gives the exact Arrow types.
 
-## Privacy and license
+## Data license
 
-IDs are keyed, version-specific pseudonyms; no keys, ID mappings, absolute timestamps, raw audio/video or text are distributed. Valid content embeddings retain their numeric values. Repeated activity can remain linkable, and similar embeddings can still be matched. Small audience groups are jointly suppressed, not noised. The files are **readable Parquet**, not encrypted or guaranteed anonymous. The public release of the data and field documentation is licensed under [CC BY-NC 4.0](LICENSE-DATA.md); this license does not cover the paper.
+The dataset and field documentation are licensed under [CC BY-NC 4.0 (Attribution–NonCommercial)](LICENSE-DATA.md). This license does not apply to the paper.
 
 ## Citation
 
